@@ -389,6 +389,7 @@ Crea un super usuario para acceder al panel de administración de Django:
 ```Shell
 python manage.py createsuperuser
 ```
+> Necesitas haber ejecutado antes el `migrate` para poder crear un super usuario
 - Sigue las instrucciones en la terminal para configurar el super usuario.
 #### 2. Hacer Migraciones
 ```Shell
