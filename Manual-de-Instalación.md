@@ -190,6 +190,7 @@ npm uninstall -g @ionic/cli@7
 ## Recursos de Frontend
 - [Angular](https://youtu.be/JWhRMyyF7nc)
 - Ionic `TO-DO`
+- [Ionic UI Components](https://ionicframework.com/docs/components)
 - Capacitor `TO-DO`
 ---
 # Backend
