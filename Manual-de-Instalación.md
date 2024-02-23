@@ -425,8 +425,9 @@ Accede a la ruta `http://127.0.0.1:8000/admin` y comprueba que puedes acceder co
 ---
 <a name="extensiones-vscode"><a/>
 # Extensiones de VSCode
-- ESLint
-- Prettier
+- **ESLint**
+- **Prettier**
+   
    Configuración:
    ```json
    "editor.formatOnSave": true,
@@ -434,12 +435,12 @@ Accede a la ruta `http://127.0.0.1:8000/admin` y comprueba que puedes acceder co
        "source.organizeImports": true
    }
    ```
-- GitLens
-- Thunder Client
-- EditorConfig fro VSCode
-- Path Intellisense
-- Auto Rename Tag
-- Auto Close Tag
+- **GitLens**
+- **Thunder Client**
+- **EditorConfig fro VSCode**
+- **Path Intellisense**
+- **Auto Rename Tag**
+- **Auto Close Tag**
 
 <a name="recursos-extra"><a/>
 # Recursos Extra
