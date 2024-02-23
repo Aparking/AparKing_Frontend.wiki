@@ -107,11 +107,11 @@ npm install -g @ionic/cli@7 native-run cordova-res
 ```
 #### 2. Instalación de las dependencias de Ionic
 ```Shell
-npm install @ionic/pwa-elements
+npm install -g @ionic/pwa-elements
 ```
 #### 3. Instalación de dependencias de Capacitor
 ```Shell
-npm install @capacitor/geolocation
+npm install -g @capacitor/geolocation
 ```
 ### Configuración del Proyecto
 #### Clonar el Proyecto desde GitHub
@@ -427,6 +427,13 @@ Accede a la ruta `http://127.0.0.1:8000/admin` y comprueba que puedes acceder co
 # Extensiones de VSCode
 - ESLint
 - Prettier
+   Configuración:
+   ```json
+   "editor.formatOnSave": true,
+   "editor.codeActionsOnSave": {
+       "source.organizeImports": true
+   }
+   ```
 - GitLens
 - Thunder Client
 - EditorConfig fro VSCode
