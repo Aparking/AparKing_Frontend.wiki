@@ -87,6 +87,7 @@ nvm install 20.11.1
 ```Shell
 nvm alias default v20.11.1
 ```
+> Cierra y abre la terminal en caso de que no se actualice la versión que estás usando
 #### 3. Limpia la cache:
 ```Shell
 nvm cache clear
@@ -119,7 +120,9 @@ npm install -g @capacitor/geolocation
 git clone https://github.com/Aparking/AparKing_Frontend.git
 ```
 ### Uso de Angular
+> En nuestro caso al usar Ionic **no vamos a hacer uso de estos comandos**
 #### Crear Proyecto
+> Este comando es sólo para inicializar un proyecto de 0, no hace falta que lo ejecutes
 ```Shell
 ng new {nombre del proyecto}
 ```
@@ -129,12 +132,19 @@ ng serve
 ```
 ### Uso de Ionic
 #### 1. Crear Proyecto
+> Este comando es sólo para inicializar un proyecto de 0, no hace falta que lo ejecutes
 ```Shell
 ionic start {nombre del proyecto} tabs --type=angular --capacitor
 ```
 #### 2. Arrancar proyecto
 ```Shell
 ionic serve
+```
+Si estás usando `Windows` y te sale que la ejecución de scripts está deshabilitada sigue los siguientes pasos:
+- Abre el PowerShell (no el cmd)
+- Ejecuta el siguiente comando:
+```Shell
+set-executionpolicy remotesigned
 ```
 ### Extensiones de VSCode
 - [Angular Essentials](https://marketplace.visualstudio.com/items?itemName=Gydunhn.angular-essentials)
@@ -245,7 +255,7 @@ Descarga el archivo de instalación de la `versión 16.2` del siguiente [enlace]
 3. En la sección `Variables del Sistema`, busca `Path`y selecciona `Editar`.
 4. Agrega la siguiente ruta:
 ```Shell
-C:\Program Files\PostgreSQL\16.2\bin
+C:\Program Files\PostgreSQL\16\bin
 ```
 #### 4. Comprueba la instalación de PostgreSQL 
 ```Shell
@@ -351,6 +361,9 @@ ALTER ROLE aparking SET timezone TO 'UTC';
 ```
 #### 5. Otorga todos los permisos
 ```sql
+ALTER USER aparking WITH SUPERUSER;
+```
+```sql
 GRANT ALL PRIVILEGES ON DATABASE aparking_db TO aparking;
 ```
 ```sql
@@ -384,7 +397,7 @@ DATABASES = {
 }
 ```
 ### Uso de Django
-#### 1. **Crear Super Usuario**:
+#### 1. Crear Super Usuario:
 > Necesitas haber ejecutado antes el `migrate` para poder crear un super usuario
 Crea un super usuario para acceder al panel de administración de Django:
 ```Shell
